@@ -1,6 +1,6 @@
 ![Murat Uyar · AI engineering and cloud automation · Bremen, Germany](profile-banner.svg)
 
-I'm a computer science master's student at the **University of Bremen**. I build AI assistants for colleagues and study how language models behave when you ask them to write code in a language they rarely see.
+I build tools that turn emails and PDFs into records people can check and use. I work with **Python** and **Microsoft Power Platform** in Bremen, Germany. I’m also pursuing a master’s in computer science at the **University of Bremen**, where I study how language models write code in languages with few training examples.
 
 ## At work
 
@@ -10,6 +10,18 @@ Bremen, Germany · Since August 2026
 I build assistants and agents for internal use in **Microsoft Copilot Studio**. I use **Power Apps** to turn manual processes into internal tools and **Power Automate** to connect the steps people would otherwise repeat by hand.
 
 ## Selected projects
+
+### [FlowDesk AI · Freight request automation ↗](https://flowdesk-logistik.kind-curry-8445.chatgpt.site)
+
+[![FlowDesk AI demo · 15 pallets from Bremen to Cologne, 6,750 kg](flowdesk-preview.svg)](https://flowdesk-logistik.kind-curry-8445.chatgpt.site)
+
+A customer wants a quote for 15 pallets from Bremen to Cologne. The email leaves out the total weight. I built FlowDesk to flag the gap, draft a follow-up for review and keep the reply with the original request.
+
+[**Try the interactive demo**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site) · Select **Demo starten** for the guided tour in German. A simulated reply adds the missing 6,750 kg. Importing the same request again opens the existing record.
+
+The public demo uses rule-based extraction in the browser. It accepts pasted text and text-based PDFs, checks eight fields and exports CSV files and email drafts. No emails are sent.
+
+`JavaScript` · `PDF.js` · `Python / FastAPI (optional AI extraction)`
 
 ### [Parliamentary Protocol AI ↗](https://github.com/uyar1/parliamentary-protocol-ai)
 
