@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" fill="none">
+<title>FlowDesk AI · Freight request workflow</title><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b0d7f0"/><stop offset="1" stop-color="#f8f6df"/></linearGradient>
+<linearGradient id="wash"><stop stop-color="#e6f3f8"/><stop offset=".32" stop-color="#e6f3f8" stop-opacity=".96"/><stop offset=".66" stop-color="#e6f3f8" stop-opacity="0"/></linearGradient>
+<linearGradient id="side" x2=".2" y2="1"><stop stop-color="#e7ff7c"/><stop offset="1" stop-color="#afd92b"/></linearGradient>
+<linearGradient id="cab" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset=".8" stop-color="#e3ebf2"/><stop offset="1" stop-color="#8ba1b4"/></linearGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#182838"/><stop offset="1" stop-color="#52778a"/></linearGradient>
+<g id="tree"><path d="M0 0v-24" stroke="#446954" stroke-width="2"/><path d="M-9-6 -4-15 -8-15 -3-24 -6-24 0-40 7-22 4-22 10-13 6-13 11-6Z" fill="#487761"/><path d="M0-40V-6H11L6-13H10L4-22H7Z" fill="#28595a"/></g>
+<g id="wind"><path d="M-3 0L-1-83H1L3 0" fill="#fafff9"/><g transform="translate(0 -82)" fill="#fff"><path id="blade" d="M0 0L-3-15 0-47 2-12Z"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/><circle r="3"/></g></g>
+<g id="wheel"><circle r="16" fill="#112239"/><circle r="12" fill="#25364b" stroke="#42536a"/><circle r="8" fill="#92a5b6" stroke="#dce4e6"/><circle r="5" fill="#30475a"/><circle r="2" fill="#cfdae1"/></g>
+<g id="groove" stroke="#fff" opacity=".17"><path d="M0 0v88m6-88v88m6-88v88m6-88v88m6-88v88m6-88v88m6-88v88"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H920V220H0z"/>
+<circle cx="786" cy="73" r="44" fill="#fff7d6"/>
+<path fill="#fff" opacity=".68" d="M445 56q6-10 27-9 10-23 42-11 20-29 56-5 24-4 33 12 33 0 40 13zm236 15q8-11 24-11 14-22 35-1 35-4 44 12zM847 24q10-10 27-10 18-21 49-6v16"/>
+<path fill="#96b9bc" d="M230 155L442 78 514 97 568 72 660 118 702 92 731 104 810 82 860 96 920 66V177H0Z"/>
+<path fill="#709e95" d="M260 146Q363 98 483 118T685 120T851 109L920 91V182H0Z"/>
+<use href="#wind" transform="translate(851 139) scale(.93)"/><use href="#wind" transform="translate(904 145) scale(.65)"/><use href="#wind" transform="translate(441 145) scale(.7)"/>
+<path fill="#9abb6d" d="M0 145Q395 94 672 149Q829 106 920 123V180H0Z"/>
+<path d="M0 171Q382 155 534 151T812 143L920 126V188H0Z" fill="#609168"/>
+<path fill="#c3d977" d="M840 154L920 136V154Z"/>
+<use href="#tree" x="866" y="169"/><use href="#tree" transform="translate(890 174) scale(1.6)"/><use href="#tree" x="909" y="169"/><use href="#tree" transform="translate(454 174) scale(1.5)"/><use href="#tree" x="434" y="169"/>
+<path stroke="#eef5ef" stroke-width="5" d="M0 166H920"/><path stroke="#73949b" stroke-width="4" stroke-dasharray="4 32" d="M0 173H920"/>
+<path fill="#536779" d="M0 175H920V220H0Z"/><path stroke="#e0eae7" stroke-width="3" d="M0 180H920M0 206H920" stroke-dasharray="95 45"/>
+<ellipse cx="662" cy="188" rx="191" ry="7" fill="#223446" opacity=".65"/>
+<g transform="translate(473 34)">
+<path d="M6 116H319V140H6Z" fill="#192b3d"/><path d="M0 19L18 11 267 11 267 120H0Z" fill="#789c22"/><rect x="7" y="13" width="260" height="104" fill="url(#side)" stroke="#efffa2" stroke-width="2"/>
+<g transform="translate(12 20)"><use href="#groove"/><use href="#groove" x="42"/><use href="#groove" x="84"/><use href="#groove" x="126"/><use href="#groove" x="168"/><use href="#groove" x="210"/></g>
+<path d="M7 111H266M7 18H266" stroke="#8daf34"/><path d="M13 115H264" stroke="#577033" stroke-width="3" stroke-dasharray="3 8"/>
+<path d="M104 52H166L158 62H96ZM97 67H147L139 77H89ZM89 82H125L117 92H81Z" fill="#142d34" transform="translate(15 -7) skewX(-5)"/>
+<path d="M7 122H17V133H7" fill="#e77149"/><path d="M126 127H212V145H126Z" fill="#b0c1c9"/><path d="M139 126V146M200 126V146" stroke="#4d6170" stroke-width="5"/>
+<path d="M271 116V47Q272 23 286 21H310Q333 21 339 46L354 88V137H338Q333 115 311 119L292 140H269Z" fill="url(#cab)" stroke="#8ca7bb"/>
+<path d="M276 46H338L353 88H292V54H276Z" fill="#172c3c"/><path d="M295 53H320L326 83H302L295 76ZM325 53H337L349 84H332Z" fill="url(#glass)"/>
+<path fill="#91b9c9" opacity=".48" d="M295 54H320L298 68ZM325 54H337L341 64 331 76Z"/>
+<path d="M285 55V121H294L301 111H328V90M273 94H351M290 36H332" stroke="#a1b4bf"/>
+<path fill="#23374a" d="M335 95H355V118H335ZM294 95H302V98H294ZM332 128H356V140H335Z"/>
+<path stroke="#778998" stroke-width="2" d="M336 101H354M336 107H354M336 113H354"/>
+<path fill="#fffce1" d="M337 121H356V126H337Z"/><rect x="316" y="66" width="6" height="15" rx="2" fill="#172939"/>
+<path d="M30 136Q45 101 119 134M222 136Q241 103 263 136M294 137Q314 100 333 137" stroke="#152438" stroke-width="6"/>
+<use href="#wheel" x="38" y="138"/><use href="#wheel" x="72" y="138"/><use href="#wheel" x="106" y="138"/><use href="#wheel" x="244" y="138"/><use href="#wheel" x="314" y="138"/>
+</g>
+<path fill="url(#wash)" d="M0 0H920V220H0Z"/>
+<g font-family="Inter,DejaVu Sans,sans-serif" fill="#13283c">
+<text x="34" y="58" font-size="13" letter-spacing="2.1" font-weight="bold">LOGISTICS  /  INTERACTIVE DEMO</text>
+<text x="31" y="111" font-size="46" font-weight="bold" letter-spacing="-2">FlowDesk AI</text>
+<text x="34" y="150" font-size="20" font-weight="bold">Bremen to Cologne</text>
+<text x="34" y="178" font-size="17">15 pallets · 6,750 kg · 1 request</text>
+</g></svg>
+
