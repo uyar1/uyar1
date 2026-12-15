@@ -11,17 +11,17 @@ I build assistants and agents for internal use in **Microsoft Copilot Studio**. 
 
 ## Selected projects
 
-### [FlowDesk AI · Freight request automation ↗](https://flowdesk-logistik.kind-curry-8445.chatgpt.site)
+### [FlowDesk AI · Freight request automation](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#demo-en)
 
-[![FlowDesk AI demo · 15 pallets from Bremen to Cologne, 6,750 kg](flowdesk-preview.svg)](https://flowdesk-logistik.kind-curry-8445.chatgpt.site)
+[![FlowDesk AI demo · 15 pallets from Bremen to Cologne, 6,750 kg](flowdesk-preview.svg)](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#demo-en)
 
-A customer wants a quote for 15 pallets from Bremen to Cologne. The email leaves out the total weight. I built FlowDesk to flag the gap, draft a follow-up for review and keep the reply with the original request.
+[**Take the one-minute tour**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#demo-en) · [**Deutsche Demo**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#demo) · [**Open the inbox**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/)
 
-[**Try the interactive demo**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site) · Select **Demo starten** for the guided tour in German. A simulated reply adds the missing 6,750 kg. Importing the same request again opens the existing record.
+A dispatcher needs a price for shipping 15 pallets from Bremen to Cologne. The customer left out the weight. FlowDesk flags the gap and drafts a question for review. When the customer replies, the dispatcher confirms **6,750 kg** on the original request. The demo uses fictional messages and sends no email.
 
-I trained a classifier on 2,800 synthetic freight requests. It suggests pickup locations, destinations and cargo from German emails and text-based PDFs in the browser. Rules handle dates, quantities and contact details. Replies use templates and require human review. The demo sends no email.
-
-[**Run the comparison**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#ki-test) · On 144 synthetic development cases, all eight fields matched the expected values in **136 cases with the classifier** and **84 with rules alone**. The eight remaining requests need a dispatcher to confirm the route.
+- **[Match a reply](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#antwort)** · In a second example, change the sender address or shipment reference to see what stops an update. A confirmed weight replaces the draft and clears any previous approval.
+- **[Check the evidence](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#sprachmodell)** · I trained a classifier on 2,800 synthetic German messages to identify pickup, delivery and cargo. An optional on-device language model can suggest missing values on supported browsers. Each additional suggestion needs a matching text passage and a human decision.
+- **[Inspect the eight misses](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#ki-test)** · All eight fields matched the expected values in **136 of 144 synthetic development cases** with rules and the classifier, compared with **84 using rules alone**. The remaining routes need confirmation. This test excludes the optional language model.
 
 `JavaScript` · `PDF.js` · `Logistic regression` · `Node.js`
 
