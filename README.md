@@ -19,9 +19,9 @@ A customer wants a quote for 15 pallets from Bremen to Cologne. The email leaves
 
 [**Try the interactive demo**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site) · Select **Demo starten** for the guided tour in German. A simulated reply adds the missing 6,750 kg. Importing the same request again opens the existing record.
 
-The public demo uses rule-based extraction in the browser. It accepts pasted text and text-based PDFs, checks eight fields and exports CSV files and email drafts. No emails are sent.
+I trained a classifier on 2,800 synthetic freight requests to identify pickup locations, destinations and cargo in German text. It runs in the browser on pasted emails and text extracted from PDFs. Fields marked **KI** are suggestions for the dispatcher to check. Rules handle dates, quantities and contact details. Reply drafts use templates, and no emails are sent.
 
-`JavaScript` · `PDF.js` · `Python / FastAPI (optional AI extraction)`
+`JavaScript` · `PDF.js` · `Logistic regression` · `Node.js`
 
 ### [Parliamentary Protocol AI ↗](https://github.com/uyar1/parliamentary-protocol-ai)
 
