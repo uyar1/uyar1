@@ -19,7 +19,9 @@ A customer wants a quote for 15 pallets from Bremen to Cologne. The email leaves
 
 [**Try the interactive demo**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site) · Select **Demo starten** for the guided tour in German. A simulated reply adds the missing 6,750 kg. Importing the same request again opens the existing record.
 
-I trained a classifier on 2,800 synthetic freight requests to identify pickup locations, destinations and cargo in German text. It runs in the browser on pasted emails and text extracted from PDFs. Fields marked **KI** are suggestions for the dispatcher to check. Rules handle dates, quantities and contact details. Reply drafts use templates, and no emails are sent.
+I trained a classifier on 2,800 synthetic freight requests. It suggests pickup locations, destinations and cargo from German emails and text-based PDFs in the browser. Rules handle dates, quantities and contact details. Replies use templates and require human review. The demo sends no email.
+
+[**Run the comparison**](https://flowdesk-logistik.kind-curry-8445.chatgpt.site/#ki-test) · On 144 synthetic development cases, all eight fields matched the expected values in **136 cases with the classifier** and **84 with rules alone**. The eight remaining requests need a dispatcher to confirm the route.
 
 `JavaScript` · `PDF.js` · `Logistic regression` · `Node.js`
 
